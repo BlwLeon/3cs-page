@@ -38,3 +38,12 @@ figure{margin:0}
 footer{margin-top:4rem;padding:2rem 1rem;text-align:center;color:var(--dim);font-size:.85rem;border-top:1px solid var(--line)}
 footer p{max-width:46rem;margin:.4rem auto}
 @media(max-width:560px){.shots{grid-template-columns:1fr}.top nav a{margin-left:.6rem;font-size:.8rem}}
+.brand img{height:34px;width:auto;border-radius:0}
+.hero h1{margin:0 auto .5rem;line-height:0}
+.hero h1 img{width:min(480px,80vw);height:auto;margin:0 auto;border-radius:0;filter:drop-shadow(0 0 24px rgba(39,200,242,.5))}
+main img{cursor:zoom-in;transition:filter .15s}
+main img:hover{filter:brightness(1.12)}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(4,8,18,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem;cursor:zoom-out}
+#lb[hidden]{display:none}
+#lb img{max-width:96vw;max-height:84vh;border-radius:6px;cursor:zoom-out}
+#lb p{margin:.8rem 0 0;color:var(--dim);text-align:center}
